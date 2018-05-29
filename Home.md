@@ -3,8 +3,8 @@
 ## Resources
 
 * [API](https://github.com/HugoRomat/flownet_SVG/blob/master/API.md)
-* [Gallery]()
-* [Live example]()
+* [Gallery](http://ilda.saclay.inria.fr/flownet/index.html)
+* [Live example](http://ilda.saclay.inria.fr/flownet/usingFlownet.html)
 
 ## Basic principle of the SVG version
 
