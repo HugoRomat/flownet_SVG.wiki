@@ -20,7 +20,7 @@ Particles can be created using different methods.
 
 * Then by adding a **pattern** property that place particles using a relative placement in the segment or by adding a **visual_pattern** property that create a custom group of particles that start at the begining of the segment. For a better comprehension see the figure below.
 
-<img src="https://github.com/HugoRomat/flownet_SVG/blob/master/APIressources/computationalMethod/computeMethod.png" width="800" height="120">
+<img src="https://github.com/HugoRomat/flownet_SVG/blob/master/APIressources/computationalMethod/comuteMethod.png" width="800" height="120">
 
 ### Animation
 
