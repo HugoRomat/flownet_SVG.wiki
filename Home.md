@@ -20,6 +20,8 @@ Particles can be created using different methods.
 
 * Then by adding a **pattern** property that place particles using a relative placement in the segment or by adding a **visual_pattern** property that create a custom group of particles that start at the begining of the segment. For a better comprehension see the figure below.
 
+<img src="https://github.com/HugoRomat/flownet_SVG/blob/master/APIressources/computationalMethod/computeMethod.png" width="800" height="120">
+
 ### Animation
 
 To animate particles flownet use a combination of **"stroke-dashoffset"** and **d3.transition()**. According to the given speed, a d3.transition() with a special computed duration is created. This transition is loop indefinitely and modify the stroke-dashoffset which as its name suggests adds a progressive shift over time that gives the impression of movement.
